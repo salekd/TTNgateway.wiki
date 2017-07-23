@@ -44,3 +44,4 @@ Run `sudo crontab -e` and add the following line to restart every day at 4am.
 
 * https://wireless-solutions.de/products/long-range-radio/ic880a
 * https://www.thethingsnetwork.org/forum/uploads/default/original/1X/4fbda86583605f4aa24dcedaab874ca5a1572825.pdf
+* LoRa crash course by Thomas Telkamp: https://www.youtube.com/watch?v=T3dGLqZrjIQ
