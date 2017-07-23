@@ -1,6 +1,6 @@
 I found a great source of inspiration in the wiki here
 https://github.com/ttn-zh/ic880a-gateway/wiki
-and built my own LoRaWAN gateway for The Things Network.
+and built my own LoRaWAN gateway based on the IMST iC880a board for The Things Network.
 
 ![](https://github.com/salekd/TTNgateway/blob/master/gateway.JPG)
 
