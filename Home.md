@@ -1,5 +1,6 @@
-I found a great source of inspiration in the wiki below and built my own LoRaWAN gateway for The Things Network.
+I found a great source of inspiration in the wiki here
 https://github.com/ttn-zh/ic880a-gateway/wiki
+and built my own LoRaWAN gateway for The Things Network.
 
 Link to my TTN gateway console: https://console.thethingsnetwork.org/gateways/eui-b827ebfffe8bd241
 
