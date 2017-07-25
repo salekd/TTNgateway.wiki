@@ -3,6 +3,7 @@ https://github.com/ttn-zh/ic880a-gateway/wiki
 and built my own LoRaWAN gateway based on the IMST iC880a board for The Things Network.
 
 ![](https://github.com/salekd/TTNgateway/blob/master/gateway.JPG)
+![](https://github.com/salekd/TTNgateway/blob/master/gateway2.JPG)
 
 Link to my TTN gateway console: https://console.thethingsnetwork.org/gateways/eui-b827ebfffe8bd241
 
