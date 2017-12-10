@@ -36,7 +36,7 @@ dtoverlay=pi3-disable-bt
 Run `sudo crontab -e` and add the following line to restart every day at 4am.
 
 ```
-4 * * * shutdown -r now
+0 4 * * * shutdown -r now
 ```
 
 
